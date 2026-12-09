@@ -1,6 +1,6 @@
 {
   "name": "cookbook.naismith.dev",
-  "packageManager": "yarn@4.11.0",
+  "packageManager": "yarn@4.19.0",
   "workspaces": [
     "apps/*",
     "packages/*"

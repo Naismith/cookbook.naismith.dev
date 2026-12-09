@@ -44,7 +44,7 @@ export const recipeSchema = z
 
 export type Recipe = z.infer<typeof recipeSchema>;
 
-export const recipes = Object.entries(recipeData).map(([path, recipe]) => {
+export const recipes = Object.entries(recipeData).map(([, recipe]) => {
   return recipeSchema.parse(recipe);
 });
 
