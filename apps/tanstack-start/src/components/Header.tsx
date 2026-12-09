@@ -17,12 +17,6 @@ export function Header() {
           >
             Recipes
           </Link>
-          <Link
-            className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
-            to="/add-recipe"
-          >
-            Add Recipe
-          </Link>
         </nav>
       </div>
     </header>
